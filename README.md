@@ -1,0 +1,2 @@
+# AlphaSwarmChatGPTPlugin
+ChatGPT Finance Plugin
